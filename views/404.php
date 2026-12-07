@@ -1,0 +1,1 @@
+<?php require __DIR__.'/layouts/header.php'; ?><section class="empty-state error-page"><span class="eyebrow">404 · PAGE NOT FOUND</span><h1>Nothing here, for now.</h1><p>The page may have moved, or perhaps it's waiting to be made.</p><a class="button button-dark" href="<?=e(url())?>">Back to the beginning</a></section><?php require __DIR__.'/layouts/footer.php'; ?>

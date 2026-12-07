@@ -1,0 +1,1 @@
+<?php $adminTitle='Not found';require __DIR__.'/layout-top.php';?><section class="admin-panel"><h1>Page not found</h1><p>This admin module is not available.</p></section><?php require __DIR__.'/layout-bottom.php';?>

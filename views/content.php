@@ -1,0 +1,1 @@
+<?php require __DIR__.'/layouts/header.php'; ?><article class="content-page"><span class="eyebrow"><?=e(setting('site_name','Atelier'))?></span><h1><?=e($page['title'])?></h1><div><?=nl2br(e(strip_tags((string)$page['content'])))?></div></article><?php require __DIR__.'/layouts/footer.php'; ?>

@@ -1,0 +1,1 @@
+<form method="post" class="inline-delete" data-confirm="Remove this item?"><?=csrf_field()?><input type="hidden" name="kind" value="<?=e($deleteKind)?>"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="<?=e($itemId)?>"><button class="danger-link">Delete</button></form>

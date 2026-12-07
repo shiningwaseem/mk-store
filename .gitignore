@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+temp/
+*.log
+error_log
+config/config.php
+.DS_Store
+.idea/

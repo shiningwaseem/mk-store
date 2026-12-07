@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+<FilesMatch "^(config\.php|config\.example\.php|bootstrap\.php|database\.sql|README\.md)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(env|log|ini|sql)$">
+  Require all denied
+</FilesMatch>
+RewriteRule ^uploads/(payments|private)/ - [F,L,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
